@@ -1,3 +1,5 @@
+> This is Scott Converse's fork of [storytold/craft-anything](https://github.com/storytold/craft-anything), kept for reference. For downloads, releases and support, use the original project.
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
